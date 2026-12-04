@@ -91,6 +91,7 @@ These hosted servers answered an MCP `initialize` request with no credentials. T
 ### Market Data
 | Server | What It Is Good For | Maintainer | Transport | Auth | Source |
 |---|---|---|---|---|---|
+| [0xArchive](https://docs.0xarchive.io/mcp-server) | Current and historical Hyperliquid and Lighter order books, trades, candles, funding, and open interest | `Official` | `Remote` | `OAuth` | [Docs](https://docs.0xarchive.io/mcp-server) |
 | [Alpha Vantage](https://github.com/alphavantage/alpha_vantage_mcp) | Crypto and FX series plus technical indicators, alongside stocks | `Official` | `Both` | `Mixed` | [GitHub](https://github.com/alphavantage/alpha_vantage_mcp) |
 | [altFINS](https://altfins.com/crypto-market-and-analytical-data-api/documentation/mcp-server/) | Screeners, technical analysis, signals, news, and calendar events | `Official` | `Remote` | `Mixed` | [Docs](https://altfins.com/crypto-market-and-analytical-data-api/documentation/mcp-server/) |
 | [Birdeye](https://data.birdeye.so/docs/agents/birdeye-mcp.md) | Solana and multichain token prices, OHLCV, and trending tokens (beta) | `Official` | `Remote` | `Mixed` | [Docs](https://data.birdeye.so/docs/agents/birdeye-mcp.md) |
