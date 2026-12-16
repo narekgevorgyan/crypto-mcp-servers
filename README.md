@@ -205,6 +205,7 @@ These hosted servers answered an MCP `initialize` request with no credentials. T
 | [Glassnode](https://docs.glassnode.com/integrations-and-tools/glassnode-mcp-server) | 900+ on-chain and market metrics for 1,700+ assets | `Official` | `Remote` | `Mixed` | [Docs](https://docs.glassnode.com/integrations-and-tools/glassnode-mcp-server) |
 | [Messari](https://docs.messari.io/mcp-server/hosted) | Messari research and news search, datasets, and asset time series (Enterprise) | `Official` | `Remote` | `OAuth` | [Docs](https://docs.messari.io/mcp-server/hosted) |
 | [Nansen](https://docs.nansen.ai/mcp/connecting) | Smart-money labels, token flows, and wallet PnL | `Official` | `Remote` | `Mixed` | [Docs](https://docs.nansen.ai/mcp/connecting) |
+| [StrictScore](https://strictscore.com/developers) | Compare project fundamentals and check dated sources for each score (Pro or Enterprise) | `Official` | `Both` | `apiKey` | [GitHub](https://github.com/KamyarTaher/strictscore-mcp) |
 | [Token Terminal](https://tokenterminal.com/docs/mcp/introduction) | Protocol revenue, fees, financial statements, and sector comparisons | `Official` | `Remote` | `OAuth` | [Docs](https://tokenterminal.com/docs/mcp/introduction) |
 | [Web3 Research MCP](https://github.com/aaronjmars/web3-research-mcp) | Free local token research reports from CoinGecko, DefiLlama, and the web | `Community` | `Local` | `No` | [GitHub](https://github.com/aaronjmars/web3-research-mcp) |
 
