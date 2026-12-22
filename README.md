@@ -107,6 +107,7 @@ These hosted servers answered an MCP `initialize` request with no credentials. T
 | [Pyth](https://docs.pyth.network/price-feeds/pro/mcp) | Real-time and historical oracle prices and candles for crypto, FX, and equities | `Official` | `Remote` | `apiKey` | [Docs](https://docs.pyth.network/price-feeds/pro/mcp) |
 | [TradingView Desktop Bridge](https://github.com/tradesdontlie/tradingview-mcp) | Drive TradingView Desktop: chart analysis, Pine Script, replay | `Community` | `Local` | `No` | [GitHub](https://github.com/tradesdontlie/tradingview-mcp) |
 | [TradingView MCP](https://github.com/atilaahmettaner/tradingview-mcp) | Crypto screeners, top gainers, indicators, and backtesting (unaffiliated) | `Community` | `Local` | `No` | [GitHub](https://github.com/atilaahmettaner/tradingview-mcp) |
+| [TrueNorth](https://github.com/Advent-AI/truenorth-mcp) | Perp funding, open interest, Hyperliquid whale positions, options, and Polymarket odds | `Official` | `Remote` | `apiKey` | [Docs](https://github.com/Advent-AI/truenorth-mcp) |
 | [Twelve Data](https://github.com/twelvedata/mcp) | Real-time and historical crypto pairs and indicators, plus stocks and FX | `Official` | `Both` | `Mixed` | [GitHub](https://github.com/twelvedata/mcp) |
 
 ### Exchanges & Trading
