@@ -229,6 +229,7 @@ These hosted servers answered an MCP `initialize` request with no credentials. T
 | [GoPlus AgentGuard](https://github.com/GoPlusSecurity/agentguard) | Guard agents against wallet drains, unlimited approvals, and malicious skills | `Official` | `Local` | `No` | [GitHub](https://github.com/GoPlusSecurity/agentguard) |
 | [OpenZeppelin Contracts](https://mcp.openzeppelin.com/) | Generate contracts from audited OpenZeppelin libraries across languages | `Official` | `Both` | `No` | [GitHub](https://github.com/OpenZeppelin/contracts-wizard/tree/master/packages/mcp) |
 | [Slither MCP](https://github.com/trailofbits/slither-mcp) | Trail of Bits static analysis, detectors, and call graphs for Solidity | `Official` | `Local` | `No` | [GitHub](https://github.com/trailofbits/slither-mcp) |
+| [TxGuard](https://txguard.aiutino-sfida.workers.dev/docs) | Pre-sign EVM/Solana tx simulation, sell-back honeypot checks, and EIP-712/7702/4337 firewall | `Official` | `Remote` | `Mixed` | [GitHub](https://github.com/idioma/txguard) |
 | [Webacy](https://docs.webacy.com/integrations/mcp-server) | Wallet, token, vault, and RWA risk scores, holder analysis, sanctions flags | `Official` | `Remote` | `apiKey` | [Docs](https://docs.webacy.com/integrations/mcp-server) |
 
 ### Aggregators & Multi-tool
