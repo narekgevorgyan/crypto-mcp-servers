@@ -82,6 +82,7 @@ These hosted servers answered an MCP `initialize` request with no credentials. T
 | [Gate](https://github.com/gate/gate-mcp) | `https://api.gatemcp.ai/mcp` | Gate public market data |
 | [Jupiter](https://developers.jup.ag/docs/ai/trading-mcp) | `https://mcp.jup.ag` | Solana swap quotes, limit orders, lending data |
 | [LI.FI](https://docs.li.fi/mcp-server/overview) | `https://mcp.li.quest/mcp` | Bridge and swap routes across 58 chains |
+| [Mooncatcher Wire](https://www.mooncatcherwire.com/agents/) | `https://www.mooncatcherwire.com/mcp` | Live crypto news ranked by market impact, search, and a daily digest |
 | [Morpho](https://docs.morpho.org/developers/agents/mcp/) | `https://mcp.morpho.org/` | Morpho vaults, markets, and positions |
 | [Solana Explorer](https://github.com/solana-foundation/explorer/tree/master/app/mcp) | `https://explorer.solana.com/mcp` | Decode Solana accounts and signatures |
 | [TronGrid](https://developers.tron.network/docs/mcp) | `https://mcp.trongrid.io/mcp` | TRON accounts, blocks, and TRC-20 data |
@@ -218,6 +219,7 @@ These hosted servers answered an MCP `initialize` request with no credentials. T
 | [Gloria AI](https://github.com/cryptobriefing-labs/gloria-mcp) | AI-curated crypto headlines with sentiment, recaps, and ticker summaries | `Official` | `Both` | `Mixed` | [GitHub](https://github.com/cryptobriefing-labs/gloria-mcp) |
 | [Kaito](https://github.com/MetaSearch-IO/kaito-mcp-server) | Crypto mindshare, social sentiment, and narrative intelligence | `Official` | `Both` | `apiKey` | [GitHub](https://github.com/MetaSearch-IO/kaito-mcp-server) |
 | [LunarCrush](https://lunarcrush.com/developers/mcp) | Social sentiment, Galaxy Score, creator attention, and trend discovery | `Official` | `Remote` | `apiKey` | [Docs](https://lunarcrush.com/developers/mcp) |
+| [Mooncatcher Wire](https://www.mooncatcherwire.com/agents/) | Live crypto news ranked by market impact, with search and a daily digest | `Official` | `Remote` | `No` | [GitHub](https://github.com/TEA-Core/mooncatcherwire-mcp) |
 | [Santiment](https://academy.santiment.net/mcp-connector/) | Social volume, sentiment, trending stories, and on-chain metrics | `Official` | `Remote` | `OAuth` | [Docs](https://academy.santiment.net/mcp-connector/) |
 
 ### Security & Smart Contracts
