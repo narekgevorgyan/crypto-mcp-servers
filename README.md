@@ -156,6 +156,7 @@ These hosted servers answered an MCP `initialize` request with no credentials. T
 | [OKX Agentic Wallet](https://web3.okx.com/onchainos/dev-docs/home/agentic-wallet-overview) | TEE agent wallet with balances, simulated DEX swaps, and broadcasting | `Official` | `Local` | `Mixed` | [GitHub](https://github.com/okx/onchainos-skills) |
 | [Phantom](https://docs.phantom.com/phantom-mcp-server/index) | Dedicated agent wallet for transfers, swaps, and signing on Solana and EVM | `Official` | `Local` | `OAuth` | [GitHub](https://github.com/phantom/phantom-connect-sdk/tree/main/packages/mcp-server) |
 | [Solana Agent Kit](https://github.com/sendaifun/solana-agent-kit/tree/v2/packages/adapter-mcp) | Solana swaps, transfers, token launches, and DeFi through 60+ actions | `Official` | `Local` | `Wallet` | [GitHub](https://github.com/sendaifun/solana-agent-kit/tree/v2/packages/adapter-mcp) |
+| [SwapRail](https://swaprail.aiutino-sfida.workers.dev/llms.txt) | Non-custodial DEX swap quotes and unsigned swap transactions across 10 EVM chains, with an optional TxGuard pre-sign check | `Community` | `Both` | `No` | [GitHub](https://github.com/idioma/swaprail) |
 | [thirdweb](https://portal.thirdweb.com/ai/mcp) | Server wallets, transfers, contract deploys and writes, bridging, and swaps | `Official` | `Remote` | `apiKey` | [Docs](https://portal.thirdweb.com/ai/mcp) |
 
 ### On-chain Data & Infrastructure
